@@ -4,7 +4,7 @@ A small Python program that fetches English technology headlines from the free
 [GNews API](https://gnews.io/) and displays them in a scrollable desktop
 window. Each story shows its title, source, publication time, description,
 and a button to open the article. The project is hosted in
-[malak-crypto/ITI-Athar-API](https://github.com/malak-crypto/ITI-Athar-API).
+[malak-crypto/ITI-Athar-API](https://github.com/malak-crypto/ITI-Athar/Week1).
 
 The free plan requires a GNews API key, allows up to 100 requests per day and
 10 articles per request, and delays headlines. Get a free key at
